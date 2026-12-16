@@ -2,6 +2,7 @@ import "../src/styles/listenNow.css";
 import SideButtons from "./lib/SideButtons";
 import SteamNow from "./assets/buttons/News.png";
 import Archive from "./assets/buttons/Archive.png";
+import VisitGrantsPass from "./assets/buttons/Visit_Grants_Pass.png";
 import Donate from "./assets/buttons/Donate.png";
 import ListenNowPlank from "./assets/buttons/Listen_Now.png";
 import { useLocation, useNavigate } from "react-router-dom";
@@ -53,6 +54,17 @@ function ListenNow() {
               className="archiveLink"
             >
               <img src={Archive} alt="archive button" id="archive" />
+            </a>
+            <a
+              href="https://visitgrantspass.com"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img
+                src={VisitGrantsPass}
+                alt="photos by Visit Grants Pass"
+                id="visitGrantsPass"
+              />
             </a>
             <div className="donateMobileButton">
               <a href="/donate">
