@@ -1,8 +1,9 @@
 import "../src/styles/listenNow.css";
 import SideButtons from "./lib/SideButtons";
-import SteamNow from "./assets/whats_up.png";
-import Archive from "./assets/Archive_Plank_2.png";
-import Donate from "./assets/Donate_Plank.png";
+import SteamNow from "./assets/buttons/News.png";
+import Archive from "./assets/buttons/Archive.png";
+import Donate from "./assets/buttons/Donate.png";
+import ListenNowPlank from "./assets/buttons/Listen_Now.png";
 import { useLocation, useNavigate } from "react-router-dom";
 import Footer from "./lib/Footer";
 import React from "react";
@@ -15,6 +16,17 @@ function ListenNow() {
     navigate("/whatsOn"); // Navigate to the /whatsOn page
   };
 
+  const listenNowUrl = "http://216.115.15.236:8888/KXCJ";
+
+  const openStream = () => {
+    const streamWindow = window.open(
+      listenNowUrl,
+      "_blank",
+      "popup,width=800,height=600"
+    );
+    if (streamWindow) streamWindow.opener = null;
+  };
+
 
   return (
     <div>
@@ -25,8 +37,14 @@ function ListenNow() {
         <div className="content">
           <div className="buttons-listen-now">
             <img
+              src={ListenNowPlank}
+              alt="listen now button"
+              id="listenTop"
+              onClick={openStream}
+            />
+            <img
               src={SteamNow}
-              alt="stream now button"
+              alt="news button"
               id="whatsUp"
               onClick={handleClick}
             />

@@ -3,10 +3,10 @@ import "../src/styles/getInvolved.css";
 import { useQuery, gql } from "@apollo/client";
 import ErrorState from "./lib/ErrorState";
 import { useNavigate } from "react-router-dom";
-import Become_DJ_Plank from "./assets/Become_A_DJ_Plank.png";
-import Submit_A_PSA from "./assets/Submit_PSA_Plank_2.png";
-import Donate_Plank_2 from "./assets/Donate_Plank.png";
-import Volunteer_Plank from "./assets/Volunteer_Plank_2.png";
+import Become_DJ_Plank from "./assets/buttons/Be_A_DJ.png";
+import Submit_A_PSA from "./assets/buttons/Submit_PSA.png";
+import Donate_Plank_2 from "./assets/buttons/Donate.png";
+import Volunteer_Plank from "./assets/buttons/Volunteer.png";
 
 import ScrollFallback from "./assets/Scroll.png";
 import Footer from "./lib/Footer";
