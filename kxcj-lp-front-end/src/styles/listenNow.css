@@ -297,3 +297,16 @@ html, body {
         height: min(190px, 12vw);
     }
 }
+
+/* Phone Listen Now page (/listenNowMobile): same river background as desktop */
+.mobileListenNowContainer {
+    background: url("../assets/backgrounds/ListenNow_River.jpg") no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    padding: 20px 0 40px;
+    box-sizing: border-box;
+}
+.mobileListenNowContainer .tock-class {
+    margin-top: 0;
+    padding: 0 12px;
+}

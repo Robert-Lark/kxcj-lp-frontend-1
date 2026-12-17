@@ -46,3 +46,14 @@
   max-width: 1550px;
   flex-shrink: 0;
 }
+
+/* Phones: zoom a bit more so the artwork fills the screen edge to edge */
+@media (max-width: 700px) {
+  .background-test-supporters:not(.about-page) .image-container-supporters {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .background-test-supporters:not(.about-page) .image-container-supporters img {
+    width: 145%;
+  }
+}
