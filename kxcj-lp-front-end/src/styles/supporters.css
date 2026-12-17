@@ -16,8 +16,14 @@
   }
 
   .image-container-supporters img {
-    width: 50%;
-    max-width: 800px;
+    width: 90%;
+    max-width: 1400px;
+  }
+
+  @media (max-width: 700px) {
+    .image-container-supporters img {
+      width: 100%;
+    }
   }
 
   .about-page .image-container-supporters img {
@@ -27,4 +33,16 @@
 /* About page has its own background (Supporters page keeps DonateBG) */
 .background-test-supporters.about-page {
   background-image: url("../assets/backgrounds/About_Snow.jpg");
+}
+
+/* The Supporters picture (from Sanity) has wide empty margins on both
+   sides, so zoom past them: the empty edges spill off-screen and the
+   artwork fills the page. (About page uses the same layout - not affected.) */
+.background-test-supporters:not(.about-page) .image-container-supporters {
+  overflow-x: hidden;
+}
+.background-test-supporters:not(.about-page) .image-container-supporters img {
+  width: 110%;
+  max-width: 1550px;
+  flex-shrink: 0;
 }
